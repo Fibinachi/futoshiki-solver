@@ -29,9 +29,7 @@ def solve(N, grid, cons):
             else:
                 empt.append(p)
 
-    full = 0
-    for v in range(1, N + 1):
-        full |= 1 << v
+    full = (1 << (N + 1)) - 2
 
     def domain(p):
         r = p // N
